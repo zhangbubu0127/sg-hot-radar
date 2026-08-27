@@ -1,0 +1,9 @@
+.venv/
+config.json
+feishu_auth_qr.png
+output/
+scrapers/.douyin_profile/
+scrapers/.xhs_profile/
+__pycache__/
+*.pyc
+.DS_Store
